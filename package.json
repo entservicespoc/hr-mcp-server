@@ -1,0 +1,19 @@
+{
+  "name": "hr-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A sample MCP server for basic HR employee CRUD operations.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3"
+  }
+}
